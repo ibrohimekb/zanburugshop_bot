@@ -11,7 +11,7 @@ import telebot
 from telebot import types
 
 TOKEN = "9110072857:AAGWHtEWsH0_aMfa0DPTMI6KFtqxd2fBMgQ"
-ADMIN_ID = 6956220447
+ADMIN_ID = "6956220447"
 DB = "zanburug_shop_v3.db"
 PAYMENT_PHONE = "759630303"
 BONUS_RATE = 0.03
