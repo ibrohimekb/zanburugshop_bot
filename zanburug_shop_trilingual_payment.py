@@ -16,7 +16,7 @@ DB = "zanburug_shop_v3.db"
 PAYMENT_PHONE = "759630303"
 BONUS_RATE = 0.03
 
-
+TOKEN = os . getenv ( "9110072857:AAGWHtEWsH0_aMfa0DPTMI6KFtqxd2fBMgQ" )
 
 bot = telebot.TeleBot(TOKEN, parse_mode="HTML")
 steps = {}
