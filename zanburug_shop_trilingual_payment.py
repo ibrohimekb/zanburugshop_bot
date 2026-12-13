@@ -6,7 +6,7 @@ Pydroid 3:
 Then paste the BotFather token into TOKEN and press Run.
 """
 import sqlite3
-from datetime import datetime, timedelta
+import os
 import telebot
 from telebot import types
 
