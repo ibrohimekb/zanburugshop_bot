@@ -16,8 +16,7 @@ DB = "zanburug_shop_v3.db"
 PAYMENT_PHONE = "759630303"
 BONUS_RATE = 0.03
 
-if "PASTE_YOUR" in TOKEN or ":" not in TOKEN:
-    raise ValueError("TOKEN хато: BotFather токенини TOKEN қўштирноғи ичига тўлиқ қўйинг.")
+
 
 bot = telebot.TeleBot(TOKEN, parse_mode="HTML")
 steps = {}
