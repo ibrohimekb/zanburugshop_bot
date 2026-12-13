@@ -10,7 +10,7 @@ from datetime import datetime, timedelta
 import telebot
 from telebot import types
 
-TOKEN = "PASTE_YOUR_BOTFATHER_TOKEN_HERE"
+TOKEN = "9110072857:AAGWHtEWsH0_aMfa0DPTMI6KFtqxd2fBMgQ"
 ADMIN_ID = 6956220447
 DB = "zanburug_shop_v3.db"
 PAYMENT_PHONE = "759630303"
